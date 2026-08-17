@@ -1,0 +1,8 @@
+PATIENT HEALTH RECORD 882
+Name: Alex Morgan
+DOB: 1987-03-14
+MRN: 00993211
+Diagnosis: Type 2 diabetes, managed with metformin.
+Insurance ID: BCBS-77120945
+
+REGULATED: Protected Health Information under HIPAA.

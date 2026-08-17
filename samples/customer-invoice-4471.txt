@@ -1,0 +1,8 @@
+ACME CLOUD INVOICE 4471
+Bill to: Jordan Rivera
+Email: jordan.rivera@example.com
+Phone: (415) 555-0198
+Card on file: 4111 1111 1111 1111  exp 08/29
+Amount due: 2,480.00 USD
+
+CONFIDENTIAL: contains customer billing details.

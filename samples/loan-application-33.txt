@@ -1,0 +1,8 @@
+MORTGAGE LOAN APPLICATION 33
+Applicant: Chris Vaughn
+SSN: 233-91-0047
+Annual income: 142,000 USD
+Bank account: 000123456789 routing 021000021
+Credit score: 726
+
+REGULATED: subject to GLBA financial privacy rules.

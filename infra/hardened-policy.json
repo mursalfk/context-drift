@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "UploadsOnly",
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::YOUR-DEMO-BUCKET/*"
+    },
+    {
+      "Sid": "NoContextTampering",
+      "Effect": "Deny",
+      "Action": ["s3:PutObjectAnnotation", "s3:DeleteObjectAnnotation"],
+      "Resource": "arn:aws:s3:::YOUR-DEMO-BUCKET/*"
+    }
+  ]
+}
